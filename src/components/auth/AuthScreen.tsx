@@ -8,6 +8,7 @@ import {
   CheckCircle2,
 } from "lucide-react"
 import { BrandLogo } from "../common/BrandLogo"
+import { DevelopmentBanner } from "../common/DevelopmentBanner"
 import { Modal } from "../common/Modal"
 import { CommunityRulesModal } from "../safety/CommunityRulesModal"
 import {
@@ -521,6 +522,10 @@ export function AuthScreen({
           </div>
         </section>
       </div>
+
+      <footer className="w-full max-w-4xl mt-4">
+        <DevelopmentBanner variant="card" />
+      </footer>
 
       {/* Community Rules Modal */}
       <CommunityRulesModal

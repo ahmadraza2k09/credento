@@ -1,5 +1,6 @@
 import { useEffect, useState, useSyncExternalStore } from "react"
 import { Navbar, NavTab } from "./components/common/Navbar"
+import { DevelopmentBanner } from "./components/common/DevelopmentBanner"
 import { AuthScreen } from "./components/auth/AuthScreen"
 import { FeedView } from "./components/feed/FeedView"
 import { NetworkView } from "./components/network/NetworkView"
@@ -575,8 +576,8 @@ export default function App() {
       />
 
       {/* Structured WordPress-style Editorial Footer */}
-      <footer className="hidden lg:block border-t border-[#cbd3ce] bg-[#f7f5ef] py-6 text-xs text-[#62736b]">
-        <div className="max-w-7xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <footer className="border-t border-[#cbd3ce] bg-[#f7f5ef] text-xs text-[#62736b]">
+        <div className="hidden lg:flex max-w-7xl mx-auto px-5 py-6 flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <span className="font-bold text-[#173a35]">Credento</span>
             <span>•</span>
@@ -644,6 +645,8 @@ export default function App() {
             Verified Student Merit • Zero Fake Profiles
           </div>
         </div>
+
+        <DevelopmentBanner variant="footer" />
       </footer>
     </div>
   )
